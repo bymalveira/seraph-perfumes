@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box
+    }
+
+    body {
+        color: #000;
+        background-color: #1b1b1b;
+        font-family: 'Cormorant Garamond', sans-serif;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+}

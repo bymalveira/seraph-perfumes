@@ -7,7 +7,7 @@ function Collection() {
       notes: "Bergamota · Pimenta · Âmbar",
       type: "Eau de Parfum",
       volume: "100ml",
-      image: "./public/images/sauvage.webp",
+      image: "/images/sauvage.webp",
     },
     {
       id: 2,
@@ -16,7 +16,7 @@ function Collection() {
       notes: "Cedro · Sândalo · Incenso",
       type: "Eau de Parfum",
       volume: "100ml",
-      image: "./public/images/bleudechanel.jpg",
+      image: "/images/bleudechanel.jpg",
     },
     {
       id: 3,
@@ -25,7 +25,7 @@ function Collection() {
       notes: "Mar · Patchouli · Incenso",
       type: "Parfum",
       volume: "75ml",
-      image: "./public/images/acqua.jpg",
+      image: "/images/acqua.jpg",
     },
     {
       id: 4,
@@ -34,7 +34,7 @@ function Collection() {
       notes: "Hortelã · Baunilha · Vetiver",
       type: "Eau de Toilette",
       volume: "100ml",
-      image: "./public/images/eros.webp",
+      image: "/images/eros.webp",
     },
     {
       id: 5,
@@ -43,7 +43,7 @@ function Collection() {
       notes: "Tabaco · Âmbar · Gengibre",
       type: "Eau de Parfum",
       volume: "100ml",
-      image: "./public/images/theone.jpg",
+      image: "/images/theone.jpg",
     },
     {
       id: 6,
@@ -52,7 +52,7 @@ function Collection() {
       notes: "Abacaxi · Bétula · Almíscar",
       type: "Parfum",
       volume: "100ml",
-      image: "./public/images/aventos.webp",
+      image: "/images/aventos.webp",
     },
   ];
 

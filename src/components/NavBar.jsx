@@ -6,7 +6,7 @@ function NavBar() {
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-center gap-8">
         <div className="flex items-center gap-2">
           <img
-            src="./public/images/logo-seraph.png"
+            src="/images/logo-seraph.png"
             alt="Séraph - Perfumes"
             className="h-8 w-auto"
           />

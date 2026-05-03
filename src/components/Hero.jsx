@@ -6,7 +6,7 @@ function Hero() {
     return (
         <div>
             <div className="w-full relative">
-                <img className="w-full" src="./public/images/hero-seraph.png" alt="Hero" />
+                <img className="w-full" src="/images/hero-seraph.png" alt="Hero" />
             </div>
 
             <div className="absolute top-100 left-70 gap-6 flex flex-col items-center text-white">
